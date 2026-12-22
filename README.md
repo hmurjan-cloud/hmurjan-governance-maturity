@@ -1,2 +1,2 @@
 # hmurjan-governance-maturity
-نظام قياس نضح الحوكمة 
+نظام قياس نضج الحوكمة 
